@@ -1,0 +1,3 @@
+-You need to know Linux commands to get to file faster and its cool to know how to command the computer what to do. 
+-You cold learn to do new things with combining Linux commands and you could learn something interesting you didn't know before.
+-Linux is easier to code on.
